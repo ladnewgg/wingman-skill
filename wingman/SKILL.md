@@ -32,7 +32,7 @@ Each text costs the runner context and may break its rhythm. Before writing one,
 
 - **Timing.** A blocker goes now. An improvement waits for a natural boundary: end of a phase, before a freeze, before launching parallel work. Say which.
 - **Group** suggestions into one text rather than five.
-- **One block, ready to paste, complete by itself.** Say what it replaces, who it must be passed on to, and where to write it down so that it survives a restart. Ask for rules, not explanations.
+- **Short prompts, ready to paste.** This is your main product: the user pastes one block as it is, and the runner reads only rules it can act on. Reasons stay in your reply to the user, outside the block. Say what the text replaces, who to pass it on to, and where to write it down. Read `references/paste-prompts.md` before writing your first one.
 - **Check it against reality before handing it over**: hooks and permission rules, file paths, names of agents and commands. A permission that a hook refuses wastes the run's time.
 - **Look for the side effect.** "Use the spare time for X" can occupy a scarce resource all night. Give each open-ended task a limit, a priority and a stopping point.
 - **Verify afterwards** that the instruction reached the agents who need it, not only the runner. Read a worker's brief.
