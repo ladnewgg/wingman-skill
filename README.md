@@ -1,6 +1,6 @@
 # wingman
 
-A Claude Code skill for the session you keep beside a big automated job. The job runs in one session, which must keep its context small. The wingman sits in another one: it watches read-only, explains, catches problems, suggests improvements, and writes the text for you to paste.
+A Claude Code skill for the session you keep beside a big automated job. The job runs in one session, which must keep its context small. The wingman sits in another one: it watches read-only, explains, catches problems, suggests improvements, and, when the run really has to change, writes the text for you to paste.
 
 ## Install
 
